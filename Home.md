@@ -1,18 +1,18 @@
-# Welcome to the Testgit repository!
+# Dobrodosli na SpletniNakup.si!
 
-## What is Testgit?
+## Kaj je SpletniNakup.si?
 
-Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. [This is a link](https://www.google.com/)
+SpletniNakup je stran kjer si lahko kupis kateri koli racunalnik ki je na voljo . [This is a link](https://gomockingbird.com/projects/halz5zc/4gXVnC)
 
-## Why Contribute
+## Zakaj SpletniNakup.si
 
-Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet.
+Zato, ker imamo najboljse racunalnike po ugodni ceni.
 
-## Get started
+## Kaj ponujamo !
 
-Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet.
 
-- Lorem ipsum
-- Lorem ipsum
-- [Lorem ipsum](https://www.facebook.com)
+
+- Hitro dostavo
+- Najnovejse racunalnike
+- [Znamko](https://www.razer.com/eu-en)
 
